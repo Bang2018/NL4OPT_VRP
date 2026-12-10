@@ -34,6 +34,11 @@ Research papers:
 11. A Survey of Optimization Modeling Meets LLMs: Progress and Future Directions
     https://ijcai.org/proceedings/2025/1192.pdf
 
+12. How Much Can Large Language Models Help Solve MIPs?
+    https://arxiv.org/pdf/2611.38194
+    GitHub : https://github.com/LLM4MIP/llm4mip.github.io
+    Web : https://llm4mip.github.io/ 
+
 🚀 I have integrated MCP, LLMs, and Solomon's Benchmarking Problems to develop an LLM-based Optimization Solver.
 
 💡 Users can simply provide a problem description in natural language along with the required data, and the solver will formulate and solve the optimization problem.
