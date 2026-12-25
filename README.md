@@ -37,7 +37,24 @@ Research papers:
 12. How Much Can Large Language Models Help Solve MIPs?
     https://arxiv.org/pdf/2611.38194
     GitHub : https://github.com/LLM4MIP/llm4mip.github.io
-    Web : https://llm4mip.github.io/ 
+    Web : https://llm4mip.github.io/
+
+13. An Agentic Framework with LLMs for Solving Complex Vehicle Routing Problems
+    https://arxiv.org/html/2510.16701v1
+
+15. Multi-Task Vehicle Routing Solver via Mixture of Specialized Experts under State-Decomposable MDP
+    https://proceedings.neurips.cc/paper_files/paper/2025/file/2ee1c87245956e3eaa71aaba5f5753eb-Paper-Conference.pdf
+
+16. EFormer: An Effective Edge-based Transformer for Vehicle Routing Problems
+    https://ijcai.org/proceedings/2025/954
+
+17. A Universal Framework for Vehicle Routing Problems with Large Language Models
+    https://www.jorsc.shu.edu.cn/EN/Y2026/V14/I3/753
+
+18. OR-Transformer: Scaling Real-Time Decision-Making to 1,000 Items
+    https://arxiv.org/abs/2609.01933
+    
+     
 
 🚀 I have integrated MCP, LLMs, and Solomon's Benchmarking Problems to develop an LLM-based Optimization Solver.
 
