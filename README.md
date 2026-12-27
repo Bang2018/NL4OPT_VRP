@@ -53,8 +53,18 @@ Research papers:
 
 18. OR-Transformer: Scaling Real-Time Decision-Making to 1,000 Items
     https://arxiv.org/abs/2609.01933
-    
-     
+
+19. Beyond Objective Equivalence: Constraint Injection for LLM-Based Optimization Modeling on Vehicle Routing Problems
+    https://aclanthology.org/2026.findings-emnlp.1787.pdf
+
+20. ARS: Automatic Routing Solver with Large Language Models
+    https://arxiv.org/pdf/2502.15359
+
+21. Dynamic modification method for vehicle routing problem models based on chain of experts
+    https://www.joca.cn/EN/Y2026/V46/I11/3435
+   
+23. A Large Language Model-Enhanced Q-learning for Capacitated Vehicle Routing Problem with Time Windows  
+    https://arxiv.org/pdf/2505.06178  
 
 🚀 I have integrated MCP, LLMs, and Solomon's Benchmarking Problems to develop an LLM-based Optimization Solver.
 
