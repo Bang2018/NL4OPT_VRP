@@ -64,7 +64,11 @@ Research papers:
     https://www.joca.cn/EN/Y2026/V46/I11/3435
    
 23. A Large Language Model-Enhanced Q-learning for Capacitated Vehicle Routing Problem with Time Windows  
-    https://arxiv.org/pdf/2505.06178  
+    https://arxiv.org/pdf/2505.06178
+
+24. BOOSTING NEURAL COMBINATORIAL OPTIMIZATION FOR LARGE-SCALE VEHICLE ROUTING PROBLEMS - ICLR 2025
+    https://openreview.net/pdf?id=TbTJJNjumY&utm_source=chatgpt.com 
+    Code: https://github.com/CIAM-Group/SIL
 
 🚀 I have integrated MCP, LLMs, and Solomon's Benchmarking Problems to develop an LLM-based Optimization Solver.
 
